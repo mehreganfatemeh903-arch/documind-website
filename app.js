@@ -6,7 +6,7 @@ metricDisclaimer:"اعداد داشبورد صرفاً نمونه نمایشی �
 capEyebrow:"CAPABILITIES",capTitle:"ابزارهای لازم برای کار با اسناد",capLead:"قابلیت‌ها برای کمک به تیم‌ها در کاهش کار دستی و افزایش دسترسی به اطلاعات طراحی شده‌اند.",f1Title:"مدیریت مخزن اسناد",f1Text:"بارگذاری و سازمان‌دهی اسناد در فضای کاری مشخص.",f2Title:"تحلیل هوشمند",f2Text:"استخراج داده‌های مهم و نمایش ساختاریافته نتایج.",f3Title:"پرسش و پاسخ مبتنی بر سند",f3Text:"یافتن اطلاعات در اسناد به زبان طبیعی.",f4Title:"گزارش و تحلیل",f4Text:"مرور وضعیت اسناد و مشاهده خروجی‌های تحلیلی.",f5Title:"گردش‌کار",f5Text:"پشتیبانی از فرایندهای مشخص برای بررسی و پیگیری اسناد.",f6Title:"مدیریت دسترسی",f6Text:"محدوده‌بندی سازمان و فضای کاری برای جداسازی داده‌ها.",
 securityEyebrow:"CONTROL & DEPLOYMENT",securityTitle:"کنترل داده، بخشی از طراحی محصول است.",securityLead:"DocuMind برای ارزیابی و استقرار کنترل‌شده در زیرساخت اختصاصی مشتری ارائه می‌شود. معماری استقرار و سیاست‌های دسترسی باید متناسب با محیط هر سازمان نهایی شوند.",sec1:"استقرار خصوصی و تحت مدیریت مشتری",sec2:"تفکیک سازمان و فضای کاری",sec3:"احراز هویت و کنترل دسترسی سمت سرور",sec4:"امکان انتخاب سرویس هوش مصنوعی متناسب با سیاست سازمان",discussDeployment:"درباره استقرار گفتگو کنیم ←",
 demoEyebrow:"TRY THE EXPERIENCE",demoTitle:"دموی تعاملی DocuMind",demoLead:"یک سناریوی نمونه را انتخاب کنید و ببینید اطلاعات سند چگونه در یک تجربه نمایشی قابل پرس‌وجو می‌شود.",demoWorkspace:"فضای کاری نمایشی",demoNavOverview:"▦ نمای کلی",demoNavFiles:"▤ اسناد نمونه",demoUser:"کاربر نمایشی",syntheticData:"داده ساختگی",demoLabel:"DEMO WORKSPACE",demoPanelTitle:"تحلیل اسناد",sampleOnly:"نمونه نمایشی",fieldSupplier:"فروشنده",fieldAmount:"مبلغ کل",fieldDate:"تاریخ صدور",fieldRef:"شناسه سند",askDocument:"از سند سؤال بپرسید",quickExamples:"نمونه پرسش‌ها",qAmount:"مبلغ کل چقدر است؟",qParty:"طرف قرارداد کیست؟",qDate:"تاریخ سند چیست؟",demoWelcome:"سلام! یکی از پرسش‌های نمونه را انتخاب کنید تا پاسخ مبتنی بر داده‌های همین سناریو نمایش داده شود.",questionPlaceholder:"سؤال خود را درباره سند بنویسید...",demoDisclaimer:"این دموی تعاملی از داده‌های ساختگی و پاسخ‌های از پیش تعریف‌شده استفاده می‌کند؛ به موتور واقعی DocuMind یا اسناد مشتری متصل نیست.",
-contactEyebrow:"LET'S TALK",contactTitle:"برای یک پایلوت کنترل‌شده آماده‌اید؟",contactLead:"نیاز سازمان و نوع اسناد خود را مطرح کنید تا درباره تناسب محصول، محدوده پایلوت و شیوه استقرار گفتگو کنیم.",nameLabel:"نام",emailLabel:"ایمیل کاری (اختیاری)",orgLabel:"سازمان",messageLabel:"شرح کوتاه نیاز",sendRequest:"دانلود فایل درخواست",contactNote:"این فرم یک فایل درخواست روی دستگاه شما دانلود می‌کند؛ اطلاعات به سایت ارسال یا ذخیره نمی‌شود.",footerText:"هوشمندسازی جریان کار با اسناد، با کنترل و شفافیت بیشتر."
+contactEyebrow:"LET'S TALK",contactTitle:"برای یک پایلوت کنترل‌شده آماده‌اید؟",contactLead:"نیاز سازمان و نوع اسناد خود را مطرح کنید تا درباره تناسب محصول، محدوده پایلوت و شیوه استقرار گفتگو کنیم.",nameLabel:"نام",emailLabel:"ایمیل کاری (الزامی)",orgLabel:"سازمان",messageLabel:"شرح کوتاه نیاز",sendRequest:"ارسال درخواست",contactNote:"اطلاعات تماس برای پیگیری درخواست حداکثر تا ۹۰ روز نگهداری می‌شود. جزئیات و راه درخواست حذف در سیاست حریم خصوصی آمده است.",consentLabel:"با ذخیره‌سازی اطلاعاتم برای پیگیری این درخواست طبق سیاست حریم خصوصی موافقم.",privacyLink:"سیاست حریم خصوصی",sending:"در حال ارسال درخواست…",sent:"درخواست شما با موفقیت ثبت شد. سپاس از تماس شما با DocuMind.",sendError:"ارسال درخواست انجام نشد. لطفاً چند دقیقه بعد دوباره تلاش کنید.",footerText:"هوشمندسازی جریان کار با اسناد، با کنترل و شفافیت بیشتر."
 },
 en: {
 navPlatform:"Platform",navCapabilities:"Capabilities",navSecurity:"Security & deployment",navDemo:"Interactive demo",navContact:"Request a pilot",
@@ -15,7 +15,7 @@ metricDisclaimer:"Dashboard figures are illustrative examples, not actual produc
 capEyebrow:"CAPABILITIES",capTitle:"The tools you need to work with documents",capLead:"Designed to help teams reduce manual effort and make information easier to access.",f1Title:"Document repository",f1Text:"Upload and organize documents in a dedicated workspace.",f2Title:"Intelligent analysis",f2Text:"Extract important data and present structured results.",f3Title:"Document-grounded Q&A",f3Text:"Find information across documents using natural language.",f4Title:"Reports and analytics",f4Text:"Review document activity and analytical outputs.",f5Title:"Workflow support",f5Text:"Support defined processes for document review and follow-up.",f6Title:"Access management",f6Text:"Organization and workspace boundaries help separate data.",
 securityEyebrow:"CONTROL & DEPLOYMENT",securityTitle:"Data control is part of the product design.",securityLead:"DocuMind is offered for evaluation and controlled deployment in customer-managed infrastructure. Deployment architecture and access policies should be finalized for each organization's environment.",sec1:"Private deployment in customer-managed infrastructure",sec2:"Organization and workspace separation",sec3:"Server-side authentication and access control",sec4:"AI service options aligned with organizational policy",discussDeployment:"Discuss deployment →",
 demoEyebrow:"TRY THE EXPERIENCE",demoTitle:"Explore the DocuMind demo",demoLead:"Choose a sample scenario and see how document information can be queried in a guided demo experience.",demoWorkspace:"Demo workspace",demoNavOverview:"▦ Overview",demoNavFiles:"▤ Sample files",demoUser:"Demo user",syntheticData:"Synthetic data",demoLabel:"DEMO WORKSPACE",demoPanelTitle:"Document analysis",sampleOnly:"Sample scenario",fieldSupplier:"Supplier",fieldAmount:"Total amount",fieldDate:"Issue date",fieldRef:"Document ID",askDocument:"Ask this document",quickExamples:"Quick questions",qAmount:"What is the total amount?",qParty:"Who are the parties?",qDate:"What is the document date?",demoWelcome:"Hello! Choose a sample question to see an answer based on this scenario's sample data.",questionPlaceholder:"Ask a question about this document...",demoDisclaimer:"This interactive demo uses synthetic data and predefined answers. It is not connected to the live DocuMind engine or any customer documents.",
-contactEyebrow:"LET'S TALK",contactTitle:"Ready to discuss a controlled pilot?",contactLead:"Tell us about your organization and document workflows so we can discuss product fit, pilot scope, and deployment options.",nameLabel:"Name",emailLabel:"Work email (optional)",orgLabel:"Organization",messageLabel:"Briefly describe your needs",sendRequest:"Download inquiry",contactNote:"This form currently creates a local preview only. It does not send or store information.",footerText:"More clarity and control for document-driven work."
+contactEyebrow:"LET'S TALK",contactTitle:"Ready to discuss a controlled pilot?",contactLead:"Tell us about your organization and document workflows so we can discuss product fit, pilot scope, and deployment options.",nameLabel:"Name",emailLabel:"Work email (required)",orgLabel:"Organization",messageLabel:"Briefly describe your needs",sendRequest:"Submit inquiry",contactNote:"Contact details are retained for up to 90 days for inquiry follow-up. See the privacy notice for details and deletion requests.",consentLabel:"I agree to the storage of my information for follow-up under the privacy notice.",privacyLink:"Privacy notice",sending:"Sending your inquiry…",sent:"Your inquiry was submitted successfully. Thank you for contacting DocuMind.",sendError:"Your inquiry could not be submitted. Please try again in a few minutes.",footerText:"More clarity and control for document-driven work."
 }
 };
 const scenarios = {
@@ -53,30 +53,24 @@ $("#langToggle").addEventListener("click",()=>setLanguage(lang==="fa"?"en":"fa")
 $("#scenarioSelect").addEventListener("change",e=>{scenario=e.target.value;renderScenario();$("#chatOutput").innerHTML=`<div class="assistant-message"><span>✦</span><p>${translations[lang].demoWelcome}</p></div>`;});
 document.querySelectorAll("[data-question]").forEach(b=>b.addEventListener("click",()=>answerQuestion(b.dataset.question)));
 $("#askForm").addEventListener("submit",e=>{e.preventDefault();const q=$("#questionInput").value.trim();if(!q)return;answerQuestion("",q);$("#questionInput").value="";});
-$("#contactForm").addEventListener("submit",e=>{
+$("#contactForm").addEventListener("submit",async e=>{
  e.preventDefault();
- const d=new FormData(e.currentTarget);
- const fa=lang==="fa";
- const lines=[
-  "DocuMind — Pilot inquiry",
-  "Date: "+new Date().toISOString(),
-  (fa?"نام":"Name")+": "+(d.get("name")||"-"),
-  (fa?"ایمیل تماس":"Contact email")+": "+(d.get("email")||"-"),
-  (fa?"سازمان":"Organization")+": "+(d.get("organization")||"-"),
-  (fa?"شرح درخواست":"Request details")+": "+(d.get("message")||"-"),
-  "",
-  fa?"این فایل توسط بازدیدکننده از فرم سایت تهیه شده است. سایت آن را ارسال یا ذخیره نکرده است.":"This file was generated locally by the visitor. The website did not send or store it."
- ];
- const blob=new Blob(["\uFEFF",lines.join("\r\n")],{type:"text/plain;charset=utf-8"});
- const url=URL.createObjectURL(blob);
- const a=document.createElement("a");
- a.href=url;
- a.download="documind-pilot-inquiry-"+new Date().toISOString().slice(0,10)+".txt";
- document.body.appendChild(a);a.click();a.remove();
- setTimeout(()=>URL.revokeObjectURL(url),1000);
- $("#contactFeedback").textContent=fa
-  ?"فایل درخواست دانلود شد. آن را نگه دارید؛ پس از راه‌اندازی راه ارتباطی تجاری می‌توانید برای ما ارسال کنید. هیچ اطلاعاتی در سایت ذخیره یا ارسال نمی‌شود."
-  :"Your inquiry file has been downloaded. Keep it and send it once a business contact channel is available. This website does not store or transmit your information.";
+ const form=e.currentTarget;
+ if(!form.reportValidity()) return;
+ const d=new FormData(form);
+ const feedback=$("#contactFeedback");
+ const submitButton=form.querySelector('button[type="submit"]');
+ const payload={name:String(d.get("name")||"").trim(),email:String(d.get("email")||"").trim(),company:String(d.get("organization")||"").trim(),subject:"DocuMind pilot inquiry",message:String(d.get("message")||"").trim(),consent:d.get("consent")==="on",website:String(d.get("website")||"")};
+ submitButton.disabled=true;
+ feedback.textContent=translations[lang].sending;
+ try{
+  const response=await fetch("https://documind-inquiry-service.mehreganfatemeh903.workers.dev/api/contact",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
+  const result=await response.json().catch(()=>({}));
+  if(!response.ok||!result.ok) throw new Error("Inquiry submission failed");
+  form.reset();
+  feedback.textContent=translations[lang].sent;
+ }catch(error){feedback.textContent=translations[lang].sendError;}
+ finally{submitButton.disabled=false;}
 });
 $("#menuToggle").addEventListener("click",()=>{const nav=$(".desktop-nav");nav.classList.toggle("open");$("#menuToggle").setAttribute("aria-expanded",nav.classList.contains("open")?"true":"false");});
 document.querySelectorAll(".desktop-nav a").forEach(a=>a.addEventListener("click",()=>{$(".desktop-nav").classList.remove("open");$("#menuToggle").setAttribute("aria-expanded","false");}));
