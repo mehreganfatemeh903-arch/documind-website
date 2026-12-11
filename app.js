@@ -60,7 +60,7 @@ $("#contactForm").addEventListener("submit",async e=>{
  const d=new FormData(form);
  const feedback=$("#contactFeedback");
  const submitButton=form.querySelector('button[type="submit"]');
- const payload={name:String(d.get("name")||"").trim(),email:String(d.get("email")||"").trim(),company:String(d.get("organization")||"").trim(),subject:"DocuMind pilot inquiry",message:String(d.get("message")||"").trim(),website:String(d.get("website")||"")};
+ const payload={name:String(d.get("name")||"").trim(),email:String(d.get("email")||"").trim(),company:String(d.get("organization")||"").trim(),subject:"DocuMind pilot inquiry",message:String(d.get("message")||"").trim(),consent:d.get("consent")==="on",website:String(d.get("website")||"")};
  submitButton.disabled=true;
  feedback.textContent=translations[lang].sending;
  try{
