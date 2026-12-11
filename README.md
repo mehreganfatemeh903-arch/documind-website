@@ -23,6 +23,11 @@ py -m http.server 8080
 - The website does not expose a public endpoint for reading submitted inquiries. Access stored records only through an authorized, secured administrative path.
 - The inquiry Worker should allow only the real website origin through CORS. If a separate preview hostname is used, configure its origin deliberately before testing.
 
+## Privacy and retention
+- `privacy.html` publishes the bilingual contact-form privacy notice.
+- Stated policy: retain inquiries for no longer than 90 days; access/correction/deletion requests go to `mehreganfatemeh903@gmail.com`, with a 30-day response target.
+- This notice alone does not perform automatic deletion. Retention enforcement and operational deletion must be implemented and verified in the inquiry Worker and D1; do not claim automated deletion until then.
+
 ## Demo and integration scope
 - The interactive demo uses predefined answers and synthetic sample documents; it is not a live demonstration of the DocuMind processing engine.
 - The website is not connected to DocuMind document-processing APIs, customer files, or customer workspaces. Only the contact form is connected to the inquiry service.
